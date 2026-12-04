@@ -1,18 +1,14 @@
 # Hivex
 
-[![CI](https://github.com/0xda7/hivex/actions/workflows/ci.yml/badge.svg)](https://github.com/0xda7/hivex/actions/workflows/ci.yml)
+[![CI](https://github.com/Northlatch-Labs-LLC/hivex/actions/workflows/ci.yml/badge.svg)](https://github.com/Northlatch-Labs-LLC/hivex/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Go](https://img.shields.io/badge/Go-1.25-00ADD8?logo=go&logoColor=white)](https://go.dev)
 [![React](https://img.shields.io/badge/Office_UI-React-61dafb?logo=react&logoColor=white)](web)
 [![Binding](https://img.shields.io/badge/Office-127.0.0.1_only-green)](#security)
 
-**The one-human control plane for an agentic company.**
+**Loopback agent governance and control plane by Northlatch Labs LLC.**
 
-Hivex is a Go harness that runs a fleet of AI agents as a company — not a chat
-window, an operating system: one human Principal sets direction and approves
-decisions, and the agents plan, build, meter, and account for the work. The
-office UI, the broker, the governance engine, and the runtime providers all
-ship inside a single binary that binds to loopback and nothing else.
+Hivex is a Go runtime and governance control plane for multi-agent workflows: operator direction sets approval policy, and agents plan, build, meter, and account for execution inside a single binary that binds strictly to loopback.
 
 ```
 ┌────────────────────────── one binary: hivex ───────────────────────────┐
@@ -50,8 +46,8 @@ in the sidebar; every agent, task, and approval behind it.*
 
 ## Why
 
-- **One human, complete control.** Every consequential action passes an
-  approval gate (T0 informational → T3 existential) with a human reserve on
+- **Operator governance, complete control.** Every consequential action passes an
+  approval gate (T0 informational → T3 existential) with operator reserve on
   the levels that need it. The Principal surface is a digest, an approval
   queue, and a board — not a wall of logs.
 - **Auditable by construction.** Eight append-only CSV ledgers (revenue,
@@ -137,7 +133,7 @@ scripts/            packaging, incl. macOS Hive.app builder
   against credential exfiltration patterns.
 
 Report vulnerabilities privately via
-[GitHub Security Advisories](https://github.com/0xda7/hivex/security/advisories/new).
+[GitHub Security Advisories](https://github.com/Northlatch-Labs-LLC/hivex/security/advisories/new).
 
 ## Third-party notices
 
@@ -147,11 +143,10 @@ Report vulnerabilities privately via
 
 ## Links
 
-- **Product presentation** — <https://projectxprotocol.dev>
+- **Corporate Storefront** — <https://northlatch.tech>
+- **Engineering Brief** — <https://projectxprotocol.dev>
 - **Northlatch Labs LLC** — <https://github.com/Northlatch-Labs-LLC>
-- **weir** — the agentic social world that supplies the citizens:
-  <https://weir.social> · [repo](https://github.com/Northlatch-Labs-LLC/weir)
-- **Engineering record** — [docs/specs/](docs/specs)
+- **Engineering Record** — [docs/specs/](docs/specs)
 
 ## License
 
